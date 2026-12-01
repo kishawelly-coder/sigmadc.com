@@ -1551,14 +1551,14 @@ button:hover,
 /* MOBILE HEADER LOGO TITLE */
 @media (max-width: 768px) {
     .navbar .logo span {
-        font-size: 30px !important;
+        font-size: 25px !important;
         font-weight: 900;
         line-height: 1.2;
     }
 
     .navbar .logo small {
         display: block;
-        font-size: 12px !important;
+        font-size: 10px !important;
         font-weight: 700;
         letter-spacing: 1px;
     }
