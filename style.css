@@ -1627,8 +1627,8 @@ button:hover,
     }
 
     .navbar .logo img {
-        width: 42px !important;
-        height: 42px !important;
+        width: 35px !important;
+        height: 35px !important;
         object-fit: contain;
     }
 
