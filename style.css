@@ -1643,9 +1643,57 @@ button:hover,
     .menu-toggle {
         display: block;
         margin: 5px auto;
-    }
+    }/* FIX FOR PHONE - SIGMA HEADER */
+@media (max-width: 768px) {
+  /* 1. Make header tight - no big space */
+  header, .header, .navbar, .site-header {
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    min-height: auto !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* 2. Make logo smaller on phone */
+  .logo img, .site-logo img, header img {
+    height: 45px !important;
+    width: auto !important;
+    max-width: 180px !important;
+  }
+
+  /* 3. Put logo and hamburger on same line */
+  header .container, .header-inner {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-direction: row !important;
+    gap: 10px !important;
+  }
+
+  /* 4. Make hamburger smaller */
+  .menu-toggle, .hamburger, button[aria-label="menu"] {
+    margin: 0 !important;
+    padding: 8px 10px !important;
+  }
+
+  /* 5. Fix the hero section - remove big top space */
+  .hero, .hero-section, .banner {
+    padding-top: 15px !important;
+    padding-bottom: 20px !important;
+    margin-top: 0 !important;
+  }
+
+  /* 6. Fix the "Complete" text getting cut */
+  .hero h1 {
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+    padding: 0 15px !important;
+    word-wrap: break-word !important;
+  }
+}
 
     .nav-links {
         width: 100%;
     }
 }
+
+
