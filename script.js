@@ -365,14 +365,7 @@ document.addEventListener("DOMContentLoaded", function () {
             footerGototopLinks: "Go to top Links",
             footerContact: "Contact Information",
 
-            footerLinks: [
-                "Home",
-                "About Us",
-                "Our Services",
-                "Our Ss",
-                "Downloads",
-                "Contact Us"
-            ],
+           
 
             footerAddress:
                 "Bukoto, Plot 2039, Moyo Close, Kampala, Uganda.",
@@ -603,14 +596,7 @@ document.addEventListener("DOMContentLoaded", function () {
             footerGototopLinks: "Retour en haut",
             footerContact: "Informations de contact",
 
-            footerLinks: [
-                "Accueil",
-                "À propos",
-                "Nos solutions",
-                "Nos services",
-                "Téléchargements",
-                "Contactez-nous"
-            ],
+           
 
             footerAddress:
                 "Bukoto, parcelle 2039, Moyo Close, Kampala, Ouganda.",
