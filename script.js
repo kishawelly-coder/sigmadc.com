@@ -362,7 +362,7 @@ document.addEventListener("DOMContentLoaded", function () {
             footerDescription:
                 "Providing innovative financial management software solutions for SACCOs, MFIs, Credit Unions and MDIs.",
 
-            footerQuickLinks: "Quick Links",
+            footerGototopLinks: "Go to top Links",
             footerContact: "Contact Information",
 
             footerLinks: [
@@ -600,7 +600,7 @@ document.addEventListener("DOMContentLoaded", function () {
             footerDescription:
                 "Des solutions innovantes de gestion financière pour les SACCO, les institutions de microfinance, les coopératives de crédit et les MDI.",
 
-            footerQuickLinks: "Liens rapides",
+            footerGototopLinks: "Retour en haut",
             footerContact: "Informations de contact",
 
             footerLinks: [
