@@ -1615,7 +1615,7 @@ button:hover,
 @media (min-width: 992px) {
 
     .hero {
-        padding-top: 35px !important;
+        padding-top: 25px !important;
         padding-bottom: 45px !important;
         min-height: auto;
     }
