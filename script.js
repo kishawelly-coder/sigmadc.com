@@ -451,7 +451,7 @@ document.addEventListener("DOMContentLoaded", function () {
             serviceNames: [
                 "Gestion des prêts",
                 "Gestion des dépôts à terme",
-                "Transactions mobiles",
+                "Transactions sur mobile",
                 "Comptabilité",
                 "Épargne et parts sociales",
                 "Évolutivité internationale",
@@ -478,8 +478,8 @@ document.addEventListener("DOMContentLoaded", function () {
                     "Demande, approbation et décaissement des prêts, garanties, cautions, radiations, rééchelonnements, provisions, capitalisation des intérêts, calcul des pénalités, commissions, assurances et frais de dossier.",
                     "Fréquences de remboursement : quotidienne, hebdomadaire, bimensuelle, mensuelle, tous les quatre mois, trimestrielle, semestrielle, annuelle et fréquence définie par l'utilisateur.",
                     "Calcul des intérêts : taux fixe, solde dégressif, intérêts escomptés, amortissement à solde dégressif et intérêts composés.",
-                    "Prêts individuels et prêts de groupe ou de membres.",
-                    "Prêts multidevises.",
+                    "Prêts individuels et crêdits de groupe ou de membres.",
+                    "Credits multidevises.",
                     "Modules d'épargne et de parts sociales liés aux produits de crédit."
                 ],
 
@@ -492,7 +492,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 // Mobile Transactions
                 [
                     "Méthodes de calcul des intérêts : solde moyen mensuel ou solde minimum mensuel.",
-                    "Traitement de fin de période : frais de tenue de compte, calcul des intérêts, soldes minimums, frais de transaction et autres frais définis par l'utilisateur."
+                    "Traitement de fin de période : frais de tenue de compte, calcul des intérêts, solde minimum, frais de transaction et autres frais définis par l'utilisateur."
                 ],
 
                 // Accounting
