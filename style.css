@@ -1692,3 +1692,19 @@ button:hover,
         justify-content: center;
     }
 }
+
+
+/* DESKTOP HERO GRID SPACING FIX */
+@media (min-width: 992px) {
+
+    .hero-visual {
+        margin-top: 45px !important;
+        padding-top: 15px !important;
+    }
+
+    .highlights-slider {
+        margin-top: 25px !important;
+        transform: translateY(20px);
+    }
+
+}
