@@ -1608,3 +1608,87 @@ button:hover,
     font-size: 24px;
 }
 
+/* =========================================
+   DESKTOP HERO SPACING FIX
+========================================= */
+
+@media (min-width: 992px) {
+
+    .hero {
+        padding-top: 35px !important;
+        padding-bottom: 45px !important;
+        min-height: auto;
+    }
+
+    .hero-content {
+        margin-top: 0 !important;
+        padding-top: 15px !important;
+        position: relative;
+        z-index: 2;
+    }
+
+    .hero-content h1 {
+        line-height: 1.15;
+        margin-bottom: 18px;
+    }
+
+    .hero-visual {
+        margin-top: 0 !important;
+        padding-top: 10px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .highlights-slider {
+        margin-top: 0 !important;
+        position: relative;
+    }
+}
+
+
+/* =========================================
+   DESKTOP IMPACT CARDS ALIGNMENT
+========================================= */
+
+@media (min-width: 992px) {
+
+    .impact {
+        padding-top: 55px;
+        padding-bottom: 65px;
+        text-align: center;
+    }
+
+    .impact .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .impact .section-title {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .impact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+        width: 100%;
+        max-width: 1080px;
+        margin: 0 auto;
+        justify-content: center;
+        align-items: stretch;
+    }
+
+    .impact-card {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+        min-height: 210px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}
